@@ -1,0 +1,26 @@
+<!DOCTYPE struts PUBLIC
+    "-//Apache Software Foundation//DTD Struts Configuration 2.3//EN"
+    "http://struts.apache.org/dtds/struts-2.3.dtd">
+
+<struts>
+  <constant name="struts.devMode" value="false" />
+
+  <package name="default" namespace="/" extends="struts-default">
+    <action name="index" class="com.blautech.empleados.web.action.EmployeeAction" method="index">
+      <result>/index.jsp</result>
+    </action>
+
+    <action name="registerForm" class="com.blautech.empleados.web.action.EmployeeAction" method="showRegister">
+      <result>/registrarEmpleado.jsp</result>
+    </action>
+
+    <action name="register" class="com.blautech.empleados.web.action.EmployeeAction" method="register">
+      <result name="success">/listarEmpleados.jsp</result>
+      <result name="input">/registrarEmpleado.jsp</result>
+    </action>
+
+    <action name="list" class="com.blautech.empleados.web.action.EmployeeAction" method="list">
+      <result>/listarEmpleados.jsp</result>
+    </action>
+  </package>
+</struts>

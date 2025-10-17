@@ -1,0 +1,26 @@
+# Archivos y carpetas de compilación
+/target/
+*.class
+*.log
+
+# Configuración de IDEs
+/.idea/
+/.vscode/
+/*.iml
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+/logs/
+*.log
+
+# Archivos de despliegue
+*.war
+*.ear
